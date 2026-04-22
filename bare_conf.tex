@@ -1,0 +1,61 @@
+\documentclass[conference]{IEEEtran}
+
+% --- Essential Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{lipsum} 
+
+% --- BibLaTeX & Zotero Integration ---
+% We use 'style=ieee' to make BibLaTeX look like the standard IEEE style
+\usepackage[
+    backend=biber,
+    style=ieee,
+    natbib=true
+]{biblatex}
+
+\addbibresource{references.bib} % Your Zotero file
+
+% --- Optional: Italicize Citations ---
+% Since you liked emphasized citations, this works here too:
+\DeclareFieldFormat{citecommand}{\mkbibemph{#1}}
+
+% --- Metadata ---
+\title{Gravitational Lensing in the Radio Regime: \\ ASTR 7200 Final Report}
+\author{
+    \IEEEauthorblockN{Charles Lee}
+    \IEEEauthorblockA{University of Manitoba\\ Winnipeg, Canada}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This report investigates the theoretical underpinnings of gravitational lensing within the framework of General Relativity, focusing on radio-wavelength observations[cite: 9, 20].
+\end{abstract}
+
+\section{Introduction}
+\cite{meneghettiIntroductionGravitationalLensing2021}
+
+\section{Basics of Gravitational Lensing Theory}
+The theory of gravitational lensing (GL) is predicated on the Theory of General Relativity[cite: 19]. Under GR, light propagates based on the geodesics of the space-time metric[cite: 20]. In most astronomical contexts, the thin-lens approximation is utilized[cite: 23].
+
+\section{Cartesian Transformations}
+To simplify the analysis of galaxy positions, sky coordinates are converted into corresponding Cartesian coordinates[cite: 218]:
+\begin{equation}
+x=s \cos(\alpha) \cos(\delta)
+\end{equation}
+\begin{equation}
+y=s \sin(\alpha) \cos(\delta)
+\end{equation}
+\begin{equation}
+z=s \sin(\delta)
+\end{equation}
+[cite: 219]
+
+% --- Bibliography Section ---
+\printbibliography
+
+\end{document}
